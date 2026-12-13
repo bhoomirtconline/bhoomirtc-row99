@@ -8,8 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o row99-site.zip
-          rm row99-site.zip
+          unzip -o row99-fixed.zip
+          rm row99-fixed.zip
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A
